@@ -1,0 +1,30 @@
+{
+  "name": "github-stats-cli",
+  "version": "1.0.0",
+  "description": "A command-line tool that fetches a GitHub user's public stats and prints a clean summary in the terminal.",
+  "bin": {
+    "ghstats": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "github",
+    "stats",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.4"
+  }
+}
